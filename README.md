@@ -65,7 +65,7 @@ Here is a glimpse of Agni AI generating fully-furnished multi-bedroom floor plan
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Ansika-Singh/Agni-AI.git
+   git clone https://github.com/shivam-jha-89/AI-Home-Design-Generator
    cd Agni-AI
    ```
 
